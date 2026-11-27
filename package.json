@@ -1,0 +1,62 @@
+{
+  "name": "dsh-wechat-bridge",
+  "version": "1.6.1",
+  "description": "通到微信：DSH 里的 AI 伙伴和微信双向互通。读微信本地库收消息、UI 自动化发消息，另带离线的历史查询（会话/群/成员/翻消息/全文搜索/未读/导出）。外人只能聊天（工具被硬拦）；可配入站白名单限制谁能发消息进来。",
+  "license": "MIT",
+  "type": "module",
+  "main": "lib/host.js",
+  "exports": {
+    ".": "./lib/host.js",
+    "./client": "./lib/client.js",
+    "./history": "./lib/history.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "bridge",
+    "cordis.patch.yml",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "slots"
+      ],
+      "external": [
+        "react"
+      ]
+    }
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "wechat",
+    "weixin",
+    "wechatauto",
+    "bridge",
+    "chat-history",
+    "search"
+  ],
+  "author": "Yuuyuko-uu",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/thawline/dsh-wechat-bridge.git"
+  },
+  "homepage": "https://github.com/thawline/dsh-wechat-bridge#readme",
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "contributors": [
+    {
+      "name": "thawline",
+      "url": "https://github.com/thawline"
+    }
+  ]
+}

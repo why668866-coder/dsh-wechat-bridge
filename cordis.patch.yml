@@ -1,0 +1,5 @@
+# DSH「通到微信」—— 伙伴说的话发到微信，微信里的话转进 DSH。
+# 另带离线查询：会话/群/成员/翻消息/全文搜索/未读/导出（只读本地库，不碰界面）。
+- insert:
+    - id: wechat-bridge
+      name: 'dsh-wechat-bridge'
